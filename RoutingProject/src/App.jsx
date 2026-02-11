@@ -1,14 +1,11 @@
-import Home from "./Components/Home"
-import Dashboard from "./Components/Dashboard"
-import Login from "./Components/Login"
-import {BrowserRouter,Routes,Route} from "react-router-dom" 
+import React from 'react'
+
 function App() {
-<BrowserRouter>
-       <Router>
-      <Route path="/" element={<Home/>} />
-           <Route path="/Login" element={<Login/>}/>
-           <Route path="/dashboard" element={<Dashboard/>}/>
-       </Router>
-       </BrowserRouter>
+  return (
+   
+      <h1>hi welcome</h1>
+    
+  )
 }
+
 export default App
